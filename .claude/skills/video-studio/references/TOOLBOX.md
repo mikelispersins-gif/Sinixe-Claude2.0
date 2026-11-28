@@ -50,8 +50,11 @@ This is a routing and setup registry, not proof that every dependency is install
 | ccusage | Usage/cost reporting utility for Claude Code | Inspect daily, weekly, monthly, session, and 5-hour-block usage | Setup instructions added; does not increase limits |
 | Graphify | Codebase knowledge-graph utility | Map project structure and relationships | Verify exact package/source before installing |
 | Agent Skills | Reusable skill format and workflow packages | Create, select, and maintain task-specific Claude capabilities | Guide added; skills are instructions, not extra tokens or installed runtimes |
+| Graphify | Local-first codebase knowledge graph | Map large/unfamiliar repositories and trace dependencies | Skill guide added; CLI requires separate installation and testing |
 | Claude efficiency | Context and workflow efficiency | Reduce wasted context and plan usage | Guide added; does not increase quotas |
-| Claude Usage Optimizer | Lean context, focused reads, concise output, and task execution | Reduce unnecessary Claude Code usage | Guide added; does not increase quotas |\n| Ponytail | Minimal, complete coding changes without over-engineering | Coding, bug fixes, refactoring, and reviews | Skill guide added; official plugin/hooks are not installed |\n| Context toolkit | Optional Graphify and Context Compress integrations plus built-in context habits | Large codebases or oversized terminal output | Guide added; optional tools are not installed or tested |
+| Claude Usage Optimizer | Lean context, focused reads, concise output, and task execution | Reduce unnecessary Claude Code usage | Guide added; does not increase quotas |
+| Ponytail | Minimal, complete coding changes without over-engineering | Coding, bug fixes, refactoring, and reviews | Skill guide added; official plugin/hooks are not installed |
+| Context toolkit | Optional Graphify and Context Compress integrations plus built-in context habits | Large codebases or oversized terminal output | Guide added; optional tools are not installed or tested |
 
 ## Skills added to this repository
 
@@ -63,7 +66,11 @@ This is a routing and setup registry, not proof that every dependency is install
 - `.claude/skills/audio-production/SKILL.md` — audio planning, voice, music, sound effects, and mixing.
 - `.claude/skills/higgsfield-katana/SKILL.md` — optional Higgsfield Katana workflow and cost guardrails.
 - `.claude/skills/video-qa/SKILL.md` — frame sampling, playback, audio, and export checks.
-- `.claude/skills/claude-usage-optimizer/SKILL.md` — minimize unnecessary context, repeated reads, tool calls, and output.\n- `.claude/skills/context-toolkit/SKILL.md` — evaluate optional Graphify and Context Compress tools, plus built-in context controls.\n- `.claude/skills/ponytail/SKILL.md` — minimal-change coding workflow, with correctness and safety preserved.
+- `.claude/skills/claude-usage-optimizer/SKILL.md` — minimize unnecessary context, repeated reads, tool calls, and output.
+- `.claude/skills/context-toolkit/SKILL.md` — evaluate optional context tools and built-in context controls.
+- `.claude/skills/graphify/SKILL.md` — map large codebases and query dependencies with Graphify.
+- `.claude/skills/ponytail/SKILL.md` — minimal-change coding workflow, with correctness and safety preserved.
+- `.claude/skills/ponytail/SKILL.md` — minimal-change coding workflow, with correctness and safety preserved.
 
 These are Claude instructions, not installed third-party runtimes. Hosted generation requires a separately connected provider. HyperFrames, GSAP, Blender, and other runtimes need setup in the environment that will render videos.
 
@@ -81,7 +88,10 @@ These are Claude instructions, not installed third-party runtimes. Hosted genera
 - **Transcribe speech / captions:** use Whisper, then FFmpeg or the chosen renderer.
 - **Remove backgrounds / upscale:** choose one supported workflow and verify its model/runtime.
 - **Check Claude usage:** use ccusage.
-- **Reduce usage waste:** use Claude Usage Optimizer for focused reads, lean context, fewer redundant tool calls, and compact answers.\n- **Keep coding changes lean:** use Ponytail for minimal, complete implementations; the repository contains the skill guide, not the upstream plugin or lifecycle hooks.\n- **Explore optional context tools:** use Context Toolkit; consider Graphify only for large/unfamiliar repos and Context Compress only for very large tool outputs. Compare actual usage before keeping either.
+- **Reduce usage waste:** use Claude Usage Optimizer for focused reads, lean context, fewer redundant tool calls, and compact answers.
+- **Keep coding changes lean:** use Ponytail for minimal, complete implementations; the repository contains the skill guide, not the upstream plugin or lifecycle hooks.
+- **Explore optional context tools:** use Context Toolkit; consider Graphify only for large/unfamiliar repos and Context Compress only for very large tool outputs. Compare actual usage before keeping either.
+- **Map a codebase:** use Graphify only when installed and the repository is large or unfamiliar; verify graph findings against source files.
 
 ## Installation safety and verification
 

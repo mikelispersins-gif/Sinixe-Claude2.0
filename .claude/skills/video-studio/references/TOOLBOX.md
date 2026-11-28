@@ -7,10 +7,10 @@ This is a routing and setup registry, not proof that every dependency is install
 | Item | Role | When to use | Status |
 |---|---|---|---|
 | claude-video / Claude Video Studio | Video-task director and specialist router | Choose a workflow and delegate to the right skill | Reference only; upstream integration not installed |
-| HyperFrames | HTML/CSS/JS-to-video workflow | Web-authored scenes, kinetic text, motion graphics | Needs setup |
+| HyperFrames | HTML/CSS/JS-to-video workflow | Web-authored scenes, kinetic text, motion graphics | Skill guidance added; runtime still needs setup |
 | brag | Project launch-video skill built around HyperFrames | Make a short launch video from a code project or website | Needs setup |
 | Remotion Skills | React-based video composition and rendering guidance | Timelines, reusable scenes, data-driven videos | Needs setup |
-| GSAP Skills | Animation guidance for GSAP | Precise web animation and motion sequences | Needs setup |
+| GSAP Skills | Animation guidance for GSAP | Precise web animation and motion sequences | Motion-design skill added; GSAP runtime still needs setup |
 | Video-Use | Video understanding/inspection workflow | Review, summarize, or reason about supplied video | Verify exact upstream project before installing |
 | Charlie's Motion Skill Pack | Motion-design skill collection | Motion graphics and design-led animation | Verify exact upstream source and license |
 | Lottie Web | Web playback of Lottie animations | Add lightweight vector animations to a web interface | Needs setup |
@@ -42,6 +42,13 @@ This is a routing and setup registry, not proof that every dependency is install
 | ccusage | Usage/cost reporting utility for Claude Code | Inspect token and usage statistics | Needs setup; not a video renderer |
 | Graphify | Codebase knowledge-graph utility | Map project structure and relationships | Verify exact package/source before installing |
 | Agent Skills | Skill format and loading convention | Package capabilities as small, on-demand instructions | Use progressive loading; do not load every skill globally |
+
+## Skills added to this repository
+
+- `.claude/skills/hyperframes/SKILL.md` — setup and workflow guidance for HyperFrames.
+- `.claude/skills/motion-design/SKILL.md` — motion-design guidance for Remotion, GSAP, Lottie, Three.js, Anime.js, and FFmpeg.
+
+These are Claude instructions, not installed third-party runtimes. HyperFrames and GSAP still need their documented dependencies installed in the environment that will render videos.
 
 ## Routing rules
 

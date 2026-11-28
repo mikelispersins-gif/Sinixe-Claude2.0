@@ -17,6 +17,9 @@ This is a routing and setup registry, not proof that every dependency is install
 | Anime.js | JavaScript animation library | Animate DOM/SVG/canvas elements | Needs setup |
 | Ponytail | Name supplied by user; identity not yet verified | Do not install until exact project/source is confirmed | Unverified |
 | Video production | Storyboarding and editing principles | Plan trailers, tutorials, game showcases, captions, and exports | Guide added at `.claude/skills/video-production/SKILL.md`; uses existing video tools |
+| AI video production | Shot-by-shot AI video direction and prompt writing | Plan AI-generated scenes, continuity, camera movement, and sound | Guide added at `.claude/skills/ai-video-production/SKILL.md`; model access depends on separate services |
+| Higgsfield Katana | Rebuild a reference edit with new permitted assets | Recreate an edit from a reference video or preset inside Claude | Guide added at `.claude/skills/higgsfield-katana/SKILL.md`; requires Higgsfield connector and a paid plan |
+| Video QA | Technical and creative export checks | Check timing, readability, audio, frame rate, and final files | Guide added at `.claude/skills/video-qa/SKILL.md`; actual playback tools must be available |
 
 ## Audio, transcription, and media processing
 
@@ -49,12 +52,18 @@ This is a routing and setup registry, not proof that every dependency is install
 
 - `.claude/skills/hyperframes/SKILL.md` — setup and workflow guidance for HyperFrames.
 - `.claude/skills/motion-design/SKILL.md` — motion-design guidance for Remotion, GSAP, Lottie, Three.js, Anime.js, and FFmpeg.
+- `.claude/skills/ai-video-production/SKILL.md` — AI video storyboards, shot prompts, continuity, and production workflow.
+- `.claude/skills/higgsfield-katana/SKILL.md` — optional Higgsfield Katana workflow and connector/cost guardrails.
+- `.claude/skills/video-qa/SKILL.md` — technical and creative video quality checks.
 
 These are Claude instructions, not installed third-party runtimes. HyperFrames and GSAP still need their documented dependencies installed in the environment that will render videos.
 
 ## Routing rules
 
 - **Create a video from code:** Remotion or HyperFrames; use GSAP/Anime.js for motion; Lottie for vector animation playback.
+- **Plan AI-generated scenes:** AI Video Production for shot lists, prompts, and continuity.
+- **Recreate a reference edit in Claude:** Higgsfield Katana, only when its official connector is configured and the user approves the displayed credit cost.
+- **Check a final export:** Video QA before reporting it as complete.
 - **Make a launch video from a project:** brag, if installed and its source is verified.
 - **Edit or convert footage:** FFmpeg.
 - **Transcribe speech / captions:** Whisper, then FFmpeg or the chosen renderer.
@@ -71,7 +80,7 @@ These are Claude instructions, not installed third-party runtimes. HyperFrames a
 2. Check license, maintenance status, install scripts, dependencies, and permissions before adding third-party code.
 3. Never commit API keys, access tokens, private footage, or model credentials.
 4. Large model weights are not source-code files; download them only when needed and confirm available storage.
-5. Installing a skill is not the same as installing its runtime. Installing a runtime is not the same as rendering a video.
+5. Installing a skill is not the same as installing its runtime or connecting a hosted service. Installing a runtime is not the same as rendering a video.
 6. After setup, run a small non-sensitive test and verify the output file before marking an item installed.
 
 

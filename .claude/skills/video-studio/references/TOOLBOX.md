@@ -1,0 +1,66 @@
+# Video Studio toolbox registry
+
+This is a routing and setup registry, not proof that every dependency is installed. Items marked **needs setup** must be installed/configured and tested in the execution environment before use. Load only the relevant section for the current task.
+
+## Video skills and creative frameworks
+
+| Item | Role | When to use | Status |
+|---|---|---|---|
+| claude-video / Claude Video Studio | Video-task director and specialist router | Choose a workflow and delegate to the right skill | Reference only; upstream integration not installed |
+| HyperFrames | HTML/CSS/JS-to-video workflow | Web-authored scenes, kinetic text, motion graphics | Needs setup |
+| brag | Project launch-video skill built around HyperFrames | Make a short launch video from a code project or website | Needs setup |
+| Remotion Skills | React-based video composition and rendering guidance | Timelines, reusable scenes, data-driven videos | Needs setup |
+| GSAP Skills | Animation guidance for GSAP | Precise web animation and motion sequences | Needs setup |
+| Video-Use | Video understanding/inspection workflow | Review, summarize, or reason about supplied video | Verify exact upstream project before installing |
+| Charlie's Motion Skill Pack | Motion-design skill collection | Motion graphics and design-led animation | Verify exact upstream source and license |
+| Lottie Web | Web playback of Lottie animations | Add lightweight vector animations to a web interface | Needs setup |
+| Anime.js | JavaScript animation library | Animate DOM/SVG/canvas elements | Needs setup |
+| Ponytail | Name supplied by user; identity not yet verified | Do not install until exact project/source is confirmed | Unverified |
+
+## Audio, transcription, and media processing
+
+| Item | Role | When to use | Status |
+|---|---|---|---|
+| Whisper | Speech recognition/transcription | Create subtitles or transcripts from audio/video | Needs model/runtime setup |
+| FFmpeg | Media processing and encoding | Trim, join, resize, convert, mix audio, add subtitles, export MP4 | Needs setup |
+
+## Image processing and AI models
+
+| Item | Role | When to use | Status |
+|---|---|---|---|
+| Rembg | Background-removal tool | Remove image backgrounds | Needs setup |
+| U-2-Net | Segmentation model used by background-removal workflows | Foreground/background separation | Model/runtime setup |
+| backgroundremover | Background-removal package/tool | Remove backgrounds from images or video frames | Needs setup |
+| BiRefNet | Background/foreground segmentation model | Higher-quality subject extraction where supported | Model/runtime setup |
+| transparent-background | Background-removal Python package/workflow | Produce transparent PNG outputs | Needs setup |
+| Real-ESRGAN | Image restoration and upscaling model | Upscale or restore images and frames | Model/runtime setup |
+
+## Project and agent utilities
+
+| Item | Role | When to use | Status |
+|---|---|---|---|
+| ccusage | Usage/cost reporting utility for Claude Code | Inspect token and usage statistics | Needs setup; not a video renderer |
+| Graphify | Codebase knowledge-graph utility | Map project structure and relationships | Verify exact package/source before installing |
+| Agent Skills | Skill format and loading convention | Package capabilities as small, on-demand instructions | Use progressive loading; do not load every skill globally |
+
+## Routing rules
+
+- **Create a video from code:** Remotion or HyperFrames; use GSAP/Anime.js for motion; Lottie for vector animation playback.
+- **Make a launch video from a project:** brag, if installed and its source is verified.
+- **Edit or convert footage:** FFmpeg.
+- **Transcribe speech / captions:** Whisper, then FFmpeg or the chosen renderer.
+- **Understand an existing video:** Video-Use, only after verifying which project the user means.
+- **Remove image backgrounds:** choose one supported workflow (for example rembg with a compatible model); do not install every model redundantly.
+- **Upscale images or frames:** Real-ESRGAN.
+- **Check Claude usage:** ccusage.
+- **Understand a large codebase:** Graphify, after verifying the intended project.
+- **Ponytail / Charlie's Motion Skill Pack / Video-Use / Graphify:** verify exact upstream repository, maintainer, license, and install steps before fetching or executing code.
+
+## Installation safety and verification
+
+1. Prefer official upstream repositories and documented package registries.
+2. Check license, maintenance status, install scripts, dependencies, and permissions before adding third-party code.
+3. Never commit API keys, access tokens, private footage, or model credentials.
+4. Large model weights are not source-code files; download them only when needed and confirm available storage.
+5. Installing a skill is not the same as installing its runtime. Installing a runtime is not the same as rendering a video.
+6. After setup, run a small non-sensitive test and verify the output file before marking an item installed.

@@ -16,17 +16,21 @@ This is a routing and setup registry, not proof that every dependency is install
 | Lottie Web | Web playback of Lottie animations | Add lightweight vector animations to a web interface | Needs setup |
 | Anime.js | JavaScript animation library | Animate DOM/SVG/canvas elements | Needs setup |
 | Ponytail | Name supplied by user; identity not yet verified | Do not install until exact project/source is confirmed | Unverified |
-| Video production | Storyboarding and editing principles | Plan trailers, tutorials, game showcases, captions, and exports | Guide added at `.claude/skills/video-production/SKILL.md`; uses existing video tools |
-| AI video production | Shot-by-shot AI video direction and prompt writing | Plan AI-generated scenes, continuity, camera movement, and sound | Guide added at `.claude/skills/ai-video-production/SKILL.md`; model access depends on separate services |
-| Higgsfield Katana | Rebuild a reference edit with new permitted assets | Recreate an edit from a reference video or preset inside Claude | Guide added at `.claude/skills/higgsfield-katana/SKILL.md`; requires Higgsfield connector and a paid plan |
-| Video QA | Technical and creative export checks | Check timing, readability, audio, frame rate, and final files | Guide added at `.claude/skills/video-qa/SKILL.md`; actual playback tools must be available |
+| Video production | Storyboards and editing | Plan trailers, tutorials, game showcases, captions, and exports | Guide added |
+| AI video production | Shot-by-shot AI video direction | Plan AI-generated scenes, prompts, and continuity | Guide added; model access depends on separate services |
+| Realistic AI video | Photorealistic footage workflow | Use connected video-generation models and reference images | Guide added; no generator is bundled or automatically connected |
+| Advanced animation | Character acting, rigging, 2D/3D scenes | Detailed animation beyond simple transforms | Guide added; Blender/3D runtimes and assets need setup |
+| Higgsfield Katana | Rebuild a reference edit with new permitted assets | Recreate an edit inside Claude | Guide added; requires official connector, account, and plan credits |
+| Video QA | Frame sampling, playback, audio, and export checks | Review final renders honestly | Guide added; playback tools must be available |
 
 ## Audio, transcription, and media processing
 
 | Item | Role | When to use | Status |
 |---|---|---|---|
+| Audio production | Voice, music, sound effects, mixing, and audio QA | Plan and mix video soundtracks | Guide added; TTS/music generation depends on connected tools |
 | Whisper | Speech recognition/transcription | Create subtitles or transcripts from audio/video | Needs model/runtime setup |
-| FFmpeg | Media processing and encoding | Trim, join, resize, convert, mix audio, add subtitles, export MP4 | Workflow installs it on the GitHub runner; not installed on the user's phone |
+| FFmpeg | Media processing and encoding | Trim, join, resize, convert, mix audio, add subtitles, export MP4 | Workflow installs it on a temporary GitHub runner; not installed on the user's phone |
+| Web Audio API | Procedural sound synthesis | Create original simple tones and effects in browser-based projects | Browser/runtime required; not professional voice or music generation |
 
 ## Image processing and AI models
 
@@ -35,7 +39,7 @@ This is a routing and setup registry, not proof that every dependency is install
 | Rembg | Background-removal tool | Remove image backgrounds | Needs setup |
 | U-2-Net | Segmentation model used by background-removal workflows | Foreground/background separation | Model/runtime setup |
 | backgroundremover | Background-removal package/tool | Remove backgrounds from images or video frames | Needs setup |
-| BiRefNet | Background/foreground segmentation model | Higher-quality subject extraction where supported | Optional Python script added in `background-removal/`; model runtime and weights still need setup |
+| BiRefNet | Background/foreground segmentation model | Higher-quality subject extraction where supported | Optional Python script added; model runtime and weights still need setup |
 | transparent-background | Background-removal Python package/workflow | Produce transparent PNG outputs | Needs setup |
 | Real-ESRGAN | Image restoration and upscaling model | Upscale or restore images and frames | Model/runtime setup |
 
@@ -43,36 +47,38 @@ This is a routing and setup registry, not proof that every dependency is install
 
 | Item | Role | When to use | Status |
 |---|---|---|---|
-| ccusage | Usage/cost reporting utility for Claude Code | Inspect daily, weekly, monthly, session, and 5-hour-block usage | Setup instructions added in `.claude/skills/ccusage/SKILL.md`; run locally with `npx ccusage@latest`; not a video renderer and does not increase limits |
+| ccusage | Usage/cost reporting utility for Claude Code | Inspect daily, weekly, monthly, session, and 5-hour-block usage | Setup instructions added; does not increase limits |
 | Graphify | Codebase knowledge-graph utility | Map project structure and relationships | Verify exact package/source before installing |
-| Agent Skills | Reusable skill format and workflow packages | Create, select, and maintain task-specific Claude capabilities | Guide added at `.claude/skills/agent-skills/SKILL.md`; skills are instructions, not extra tokens or installed runtimes |
-| Claude efficiency | Context and workflow efficiency | Reduce wasted context, improve prompts, plan usage, and protect secrets | Guide added at `.claude/skills/claude-efficiency/SKILL.md`; does not increase quotas |
+| Agent Skills | Reusable skill format and workflow packages | Create, select, and maintain task-specific Claude capabilities | Guide added; skills are instructions, not extra tokens or installed runtimes |
+| Claude efficiency | Context and workflow efficiency | Reduce wasted context and plan usage | Guide added; does not increase quotas |
 
 ## Skills added to this repository
 
-- `.claude/skills/hyperframes/SKILL.md` — setup and workflow guidance for HyperFrames.
-- `.claude/skills/motion-design/SKILL.md` — motion-design guidance for Remotion, GSAP, Lottie, Three.js, Anime.js, and FFmpeg.
-- `.claude/skills/ai-video-production/SKILL.md` — AI video storyboards, shot prompts, continuity, and production workflow.
-- `.claude/skills/higgsfield-katana/SKILL.md` — optional Higgsfield Katana workflow and connector/cost guardrails.
-- `.claude/skills/video-qa/SKILL.md` — technical and creative video quality checks.
+- `.claude/skills/hyperframes/SKILL.md` — HyperFrames setup and workflow.
+- `.claude/skills/motion-design/SKILL.md` — Remotion, GSAP, Lottie, Three.js, Anime.js, and FFmpeg motion design.
+- `.claude/skills/ai-video-production/SKILL.md` — AI video storyboards, prompts, continuity, and production.
+- `.claude/skills/realistic-ai-video/SKILL.md` — realistic footage workflow and connected-model checks.
+- `.claude/skills/advanced-animation/SKILL.md` — character acting, 2D/3D animation, rigging, and rendering.
+- `.claude/skills/audio-production/SKILL.md` — audio planning, voice, music, sound effects, and mixing.
+- `.claude/skills/higgsfield-katana/SKILL.md` — optional Higgsfield Katana workflow and cost guardrails.
+- `.claude/skills/video-qa/SKILL.md` — frame sampling, playback, audio, and export checks.
 
-These are Claude instructions, not installed third-party runtimes. HyperFrames and GSAP still need their documented dependencies installed in the environment that will render videos.
+These are Claude instructions, not installed third-party runtimes. Hosted generation requires a separately connected provider. HyperFrames, GSAP, Blender, and other runtimes need setup in the environment that will render videos.
 
 ## Routing rules
 
-- **Create a video from code:** Remotion or HyperFrames; use GSAP/Anime.js for motion; Lottie for vector animation playback.
-- **Plan AI-generated scenes:** AI Video Production for shot lists, prompts, and continuity.
-- **Recreate a reference edit in Claude:** Higgsfield Katana, only when its official connector is configured and the user approves the displayed credit cost.
-- **Check a final export:** Video QA before reporting it as complete.
-- **Make a launch video from a project:** brag, if installed and its source is verified.
-- **Edit or convert footage:** FFmpeg.
-- **Transcribe speech / captions:** Whisper, then FFmpeg or the chosen renderer.
-- **Understand an existing video:** Video-Use, only after verifying which project the user means.
-- **Remove image backgrounds:** choose one supported workflow (for example rembg with a compatible model); do not install every model redundantly.
-- **Upscale images or frames:** Real-ESRGAN.
-- **Check Claude usage:** ccusage.
-- **Understand a large codebase:** Graphify, after verifying the intended project.
-- **Ponytail / Charlie's Motion Skill Pack / Video-Use / Graphify:** verify exact upstream repository, maintainer, license, and install steps before fetching or executing code.
+- **Photorealistic footage:** use Realistic AI Video; verify a real video generator is connected before promising generation.
+- **Plan AI-generated scenes:** use AI Video Production for shot lists, prompts, and continuity.
+- **Detailed character animation or 3D:** use Advanced Animation; check whether Blender/Three.js/rig assets are available.
+- **Code-authored video:** use Remotion or HyperFrames; use GSAP/Anime.js for motion and Lottie for existing vector animations.
+- **Voice, music, and sound effects:** use Audio Production; verify the TTS/music provider exists and check rights/cost.
+- **Recreate a reference edit:** use Higgsfield Katana only when its official connector is configured and the user approves any credit cost.
+- **Check a final export:** use Video QA; distinguish metadata, sampled frames, full playback, and audio listening.
+- **Make a launch video:** use brag only if installed and its source is verified.
+- **Edit or convert footage:** use FFmpeg.
+- **Transcribe speech / captions:** use Whisper, then FFmpeg or the chosen renderer.
+- **Remove backgrounds / upscale:** choose one supported workflow and verify its model/runtime.
+- **Check Claude usage:** use ccusage.
 
 ## Installation safety and verification
 
@@ -80,16 +86,15 @@ These are Claude instructions, not installed third-party runtimes. HyperFrames a
 2. Check license, maintenance status, install scripts, dependencies, and permissions before adding third-party code.
 3. Never commit API keys, access tokens, private footage, or model credentials.
 4. Large model weights are not source-code files; download them only when needed and confirm available storage.
-5. Installing a skill is not the same as installing its runtime or connecting a hosted service. Installing a runtime is not the same as rendering a video.
-6. After setup, run a small non-sensitive test and verify the output file before marking an item installed.
-
+5. Installing a skill is not installing its runtime or connecting a hosted service. Installing a runtime is not proof of a successful render.
+6. After setup, run a small non-sensitive test and verify the output before marking an item installed.
+7. Ask before paid generations or subscriptions; involve a parent/guardian for paid services when the user is a minor.
 
 ## Roblox game development
 
 | Item | Role | When to use | Status |
 |---|---|---|---|
-| Roblox game development | Luau and Roblox Studio workflow | Script mechanics, UI, multiplayer systems, saving, and debugging | Guide added at `.claude/skills/roblox-game-dev/SKILL.md`; Roblox Studio/runtime is not installed here |
-| Roblox game design | Gameplay and progression design | Plan obbies, tycoons, simulators, round-based games, and maps | Guide added at `.claude/skills/roblox-game-design/SKILL.md` |
+| Roblox game development | Luau and Roblox Studio workflow | Script mechanics, UI, multiplayer systems, saving, debugging | Guide added; Roblox Studio/runtime is not installed here |
+| Roblox game design | Gameplay and progression design | Plan obbies, tycoons, simulators, round-based games, and maps | Guide added |
 | Luau | Roblox scripting language | Write and debug Roblox scripts | Use Roblox Creator Hub and Luau official docs |
 | Rojo | Optional code-first Roblox project sync | Edit Roblox projects in a code editor and sync with Studio | Optional; requires separate setup |
-

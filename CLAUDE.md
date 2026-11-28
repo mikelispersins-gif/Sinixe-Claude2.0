@@ -17,7 +17,6 @@ For large or unfamiliar repositories, dependency tracing, or architecture questi
 
 For coding tasks, bug fixes, refactoring, or code review, use `.claude/skills/ponytail/SKILL.md` when a minimal-change approach is useful; preserve all requested features, validation, security, and tests.
 
-For OmniRoute gateway, model routing, or provider fallback questions, use `.claude/skills/omniroute/SKILL.md`. Treat it as optional guidance only: never connect providers, install software, alter settings, or handle credentials without explicit approval and appropriate adult review.
 
 For Claude usage, context efficiency, prompt planning, or usage limits, use `.claude/skills/claude-efficiency/SKILL.md` and `.claude/skills/claude-usage-optimizer/SKILL.md` only when relevant. Use `.claude/skills/context-toolkit/SKILL.md` only when evaluating optional context tools such as Graphify or Context Compress; do not install them automatically. For reusable skill authoring and organization, use `.claude/skills/agent-skills/SKILL.md`. For Claude Code usage reports, use `.claude/skills/ccusage/SKILL.md`.
 

@@ -51,6 +51,7 @@ This is a routing and setup registry, not proof that every dependency is install
 | Graphify | Codebase knowledge-graph utility | Map project structure and relationships | Verify exact package/source before installing |
 | Agent Skills | Reusable skill format and workflow packages | Create, select, and maintain task-specific Claude capabilities | Guide added; skills are instructions, not extra tokens or installed runtimes |
 | Claude efficiency | Context and workflow efficiency | Reduce wasted context and plan usage | Guide added; does not increase quotas |
+| Claude Usage Optimizer | Lean context, focused reads, concise output, and task execution | Reduce unnecessary Claude Code usage | Guide added; does not increase quotas |
 
 ## Skills added to this repository
 
@@ -62,6 +63,7 @@ This is a routing and setup registry, not proof that every dependency is install
 - `.claude/skills/audio-production/SKILL.md` — audio planning, voice, music, sound effects, and mixing.
 - `.claude/skills/higgsfield-katana/SKILL.md` — optional Higgsfield Katana workflow and cost guardrails.
 - `.claude/skills/video-qa/SKILL.md` — frame sampling, playback, audio, and export checks.
+- `.claude/skills/claude-usage-optimizer/SKILL.md` — minimize unnecessary context, repeated reads, tool calls, and output.
 
 These are Claude instructions, not installed third-party runtimes. Hosted generation requires a separately connected provider. HyperFrames, GSAP, Blender, and other runtimes need setup in the environment that will render videos.
 
@@ -79,6 +81,7 @@ These are Claude instructions, not installed third-party runtimes. Hosted genera
 - **Transcribe speech / captions:** use Whisper, then FFmpeg or the chosen renderer.
 - **Remove backgrounds / upscale:** choose one supported workflow and verify its model/runtime.
 - **Check Claude usage:** use ccusage.
+- **Reduce usage waste:** use Claude Usage Optimizer for focused reads, lean context, fewer redundant tool calls, and compact answers.
 
 ## Installation safety and verification
 

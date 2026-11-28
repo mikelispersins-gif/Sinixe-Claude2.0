@@ -1,6 +1,6 @@
 # Project instructions
 
-For video, animation, audio, or image-processing requests, use the `.claude/skills/video-studio/SKILL.md` skill. Load its `references/TOOLBOX.md` only when tool selection or setup details are needed. Use `.claude/skills/video-production/SKILL.md` for storyboards, pacing, trailers, and export planning.
+For video, animation, audio, or image-processing requests, use the `.claude/skills/video-studio/SKILL.md` skill. Load its `references/TOOLBOX.md` only when tool selection or setup details are needed. Use `.claude/skills/video-production/SKILL.md` for storyboards and editing, `.claude/skills/ai-video-production/SKILL.md` for AI shot planning and prompts, `.claude/skills/video-qa/SKILL.md` for export checks, and `.claude/skills/higgsfield-katana/SKILL.md` only for Higgsfield Katana requests.
 
 For Roblox game ideas and mechanics, use `.claude/skills/roblox-game-design/SKILL.md`. For Luau scripts, Roblox Studio setup, debugging, UI, multiplayer, or saving systems, use `.claude/skills/roblox-game-dev/SKILL.md`.
 

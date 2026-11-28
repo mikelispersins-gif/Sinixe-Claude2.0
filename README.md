@@ -6,10 +6,10 @@ A beginner-friendly AI assistant project with on-demand skills, a code-based vid
 
 - Claude usage efficiency: [claude-efficiency](.claude/skills/claude-efficiency/SKILL.md)
 - Usage optimization: [claude-usage-optimizer](.claude/skills/claude-usage-optimizer/SKILL.md)
-- Usage reports with ccusage: [ccusage](.claude/skills/ccusage/SKILL.md)\n- Optional context tools: [context-toolkit](.claude/skills/context-toolkit/SKILL.md)
+- Usage reports with ccusage: [ccusage](.claude/skills/ccusage/SKILL.md)\n- Optional context tools: [context-toolkit](.claude/skills/context-toolkit/SKILL.md)\n- Minimal-change coding workflow: [ponytail](.claude/skills/ponytail/SKILL.md)
 - Creating and organizing skills: [agent-skills](.claude/skills/agent-skills/SKILL.md)
 
-The usage optimizer encourages focused file reads, fewer repeated tool calls, compact context, smaller targeted tests, and concise replies. The context toolkit documents optional Graphify (for large codebases) and Context Compress (for oversized tool output); neither is installed or verified by adding the guide. In Claude Code, use /clear between unrelated tasks, /compact when context is crowded, and /context to inspect context usage. Skills and these workflow habits can reduce waste, but they do not increase subscription quotas, bypass usage limits, or guarantee a particular percentage saving.
+The usage optimizer encourages focused file reads, fewer repeated tool calls, compact context, smaller targeted tests, and concise replies. Ponytail encourages minimal, complete code changes without cutting validation, security, or necessary tests. This repository includes the skill guide only; the upstream Claude Code plugin and hooks must be installed separately. The context toolkit documents optional Graphify (for large codebases) and Context Compress (for oversized tool output); neither is installed or verified by adding the guide. In Claude Code, use /clear between unrelated tasks, /compact when context is crowded, and /context to inspect context usage. Skills and these workflow habits can reduce waste, but they do not increase subscription quotas, bypass usage limits, or guarantee a particular percentage saving.
 
 ## Video creation
 

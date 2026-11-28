@@ -16,6 +16,7 @@ This is a routing and setup registry, not proof that every dependency is install
 | Lottie Web | Web playback of Lottie animations | Add lightweight vector animations to a web interface | Needs setup |
 | Anime.js | JavaScript animation library | Animate DOM/SVG/canvas elements | Needs setup |
 | Ponytail | Name supplied by user; identity not yet verified | Do not install until exact project/source is confirmed | Unverified |
+| Video production | Storyboarding and editing principles | Plan trailers, tutorials, game showcases, captions, and exports | Guide added at `.claude/skills/video-production/SKILL.md`; uses existing video tools |
 
 ## Audio, transcription, and media processing
 
@@ -42,6 +43,7 @@ This is a routing and setup registry, not proof that every dependency is install
 | ccusage | Usage/cost reporting utility for Claude Code | Inspect daily, weekly, monthly, session, and 5-hour-block usage | Setup instructions added in `.claude/skills/ccusage/SKILL.md`; run locally with `npx ccusage@latest`; not a video renderer and does not increase limits |
 | Graphify | Codebase knowledge-graph utility | Map project structure and relationships | Verify exact package/source before installing |
 | Agent Skills | Reusable skill format and workflow packages | Create, select, and maintain task-specific Claude capabilities | Guide added at `.claude/skills/agent-skills/SKILL.md`; skills are instructions, not extra tokens or installed runtimes |
+| Claude efficiency | Context and workflow efficiency | Reduce wasted context, improve prompts, plan usage, and protect secrets | Guide added at `.claude/skills/claude-efficiency/SKILL.md`; does not increase quotas |
 
 ## Skills added to this repository
 
@@ -71,3 +73,14 @@ These are Claude instructions, not installed third-party runtimes. HyperFrames a
 4. Large model weights are not source-code files; download them only when needed and confirm available storage.
 5. Installing a skill is not the same as installing its runtime. Installing a runtime is not the same as rendering a video.
 6. After setup, run a small non-sensitive test and verify the output file before marking an item installed.
+
+
+## Roblox game development
+
+| Item | Role | When to use | Status |
+|---|---|---|---|
+| Roblox game development | Luau and Roblox Studio workflow | Script mechanics, UI, multiplayer systems, saving, and debugging | Guide added at `.claude/skills/roblox-game-dev/SKILL.md`; Roblox Studio/runtime is not installed here |
+| Roblox game design | Gameplay and progression design | Plan obbies, tycoons, simulators, round-based games, and maps | Guide added at `.claude/skills/roblox-game-design/SKILL.md` |
+| Luau | Roblox scripting language | Write and debug Roblox scripts | Use Roblox Creator Hub and Luau official docs |
+| Rojo | Optional code-first Roblox project sync | Edit Roblox projects in a code editor and sync with Studio | Optional; requires separate setup |
+

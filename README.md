@@ -5,10 +5,11 @@ A beginner-friendly AI assistant project with on-demand skills, a code-based vid
 ## Claude usage and skills
 
 - Claude usage efficiency: [claude-efficiency](.claude/skills/claude-efficiency/SKILL.md)
+- Usage optimization: [claude-usage-optimizer](.claude/skills/claude-usage-optimizer/SKILL.md)
 - Usage reports with ccusage: [ccusage](.claude/skills/ccusage/SKILL.md)
 - Creating and organizing skills: [agent-skills](.claude/skills/agent-skills/SKILL.md)
 
-Skills help Claude follow repeatable workflows and reduce unnecessary context loading. They do not increase subscription quotas or provide unlimited tokens.
+The usage optimizer encourages focused file reads, fewer repeated tool calls, compact context, smaller targeted tests, and concise replies. In Claude Code, use /clear between unrelated tasks, /compact when context is crowded, and /context to inspect context usage. Skills and these workflow habits can reduce waste, but they do not increase subscription quotas, bypass usage limits, or guarantee a particular percentage saving.
 
 ## Video creation
 

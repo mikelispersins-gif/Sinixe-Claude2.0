@@ -2,6 +2,11 @@
 
 A beginner-friendly AI assistant project with on-demand skills, a code-based video engine, and Roblox game-development guidance.
 
+## Claude Free setup
+
+- Claude Free project instructions and quick reference: [CLAUDE-FREE-SETUP.md](CLAUDE-FREE-SETUP.md)
+- This is a reusable prompt/knowledge setup for Claude.ai Free. It does not install Claude Code plugins or external software.
+
 ## Claude usage and skills
 
 - Claude usage efficiency: [claude-efficiency](.claude/skills/claude-efficiency/SKILL.md)

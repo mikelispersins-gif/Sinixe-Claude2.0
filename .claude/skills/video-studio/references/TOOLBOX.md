@@ -18,7 +18,7 @@ This is a routing and setup registry, not proof that every dependency is install
 | Ponytail | Name supplied by user; identity not yet verified | Do not install until exact project/source is confirmed | Unverified |
 | Video production | Storyboards and editing | Plan trailers, tutorials, game showcases, captions, and exports | Guide added |
 | AI video production | Shot-by-shot AI video direction | Plan AI-generated scenes, prompts, and continuity | Guide added; model access depends on separate services |
-| Realistic AI video | Photorealistic footage workflow | Use connected video-generation models and reference images | Guide added; no generator is bundled or automatically connected |
+| Realistic AI video (non-human) | Realistic scenery, objects, vehicles, animals, and environments | Use connected video-generation models; avoid photorealistic humans | Guide added; no generator is bundled or automatically connected |
 | Advanced animation | Character acting, rigging, 2D/3D scenes | Detailed animation beyond simple transforms | Guide added; Blender/3D runtimes and assets need setup |
 | Higgsfield Katana | Rebuild a reference edit with new permitted assets | Recreate an edit inside Claude | Guide added; requires official connector, account, and plan credits |
 | Video QA | Frame sampling, playback, audio, and export checks | Review final renders honestly | Guide added; playback tools must be available |
@@ -57,7 +57,7 @@ This is a routing and setup registry, not proof that every dependency is install
 - `.claude/skills/hyperframes/SKILL.md` — HyperFrames setup and workflow.
 - `.claude/skills/motion-design/SKILL.md` — Remotion, GSAP, Lottie, Three.js, Anime.js, and FFmpeg motion design.
 - `.claude/skills/ai-video-production/SKILL.md` — AI video storyboards, prompts, continuity, and production.
-- `.claude/skills/realistic-ai-video/SKILL.md` — realistic footage workflow and connected-model checks.
+- `.claude/skills/realistic-ai-video/SKILL.md` — realistic non-human footage workflow; explicitly avoids photorealistic humans.
 - `.claude/skills/advanced-animation/SKILL.md` — character acting, 2D/3D animation, rigging, and rendering.
 - `.claude/skills/audio-production/SKILL.md` — audio planning, voice, music, sound effects, and mixing.
 - `.claude/skills/higgsfield-katana/SKILL.md` — optional Higgsfield Katana workflow and cost guardrails.
@@ -67,7 +67,7 @@ These are Claude instructions, not installed third-party runtimes. Hosted genera
 
 ## Routing rules
 
-- **Photorealistic footage:** use Realistic AI Video; verify a real video generator is connected before promising generation.
+- **Realistic footage:** use Realistic AI Video for scenery, objects, vehicles, animals, and environments; avoid photorealistic humans by default.
 - **Plan AI-generated scenes:** use AI Video Production for shot lists, prompts, and continuity.
 - **Detailed character animation or 3D:** use Advanced Animation; check whether Blender/Three.js/rig assets are available.
 - **Code-authored video:** use Remotion or HyperFrames; use GSAP/Anime.js for motion and Lottie for existing vector animations.

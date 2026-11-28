@@ -22,7 +22,7 @@ This is a routing and setup registry, not proof that every dependency is install
 | Item | Role | When to use | Status |
 |---|---|---|---|
 | Whisper | Speech recognition/transcription | Create subtitles or transcripts from audio/video | Needs model/runtime setup |
-| FFmpeg | Media processing and encoding | Trim, join, resize, convert, mix audio, add subtitles, export MP4 | Needs setup |
+| FFmpeg | Media processing and encoding | Trim, join, resize, convert, mix audio, add subtitles, export MP4 | Workflow installs it on the GitHub runner; not installed on the user's phone |
 
 ## Image processing and AI models
 
@@ -31,7 +31,7 @@ This is a routing and setup registry, not proof that every dependency is install
 | Rembg | Background-removal tool | Remove image backgrounds | Needs setup |
 | U-2-Net | Segmentation model used by background-removal workflows | Foreground/background separation | Model/runtime setup |
 | backgroundremover | Background-removal package/tool | Remove backgrounds from images or video frames | Needs setup |
-| BiRefNet | Background/foreground segmentation model | Higher-quality subject extraction where supported | Model/runtime setup |
+| BiRefNet | Background/foreground segmentation model | Higher-quality subject extraction where supported | Optional Python script added in `background-removal/`; model runtime and weights still need setup |
 | transparent-background | Background-removal Python package/workflow | Produce transparent PNG outputs | Needs setup |
 | Real-ESRGAN | Image restoration and upscaling model | Upscale or restore images and frames | Model/runtime setup |
 

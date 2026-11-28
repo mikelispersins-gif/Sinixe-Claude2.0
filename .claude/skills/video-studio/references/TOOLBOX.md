@@ -41,7 +41,7 @@ This is a routing and setup registry, not proof that every dependency is install
 |---|---|---|---|
 | ccusage | Usage/cost reporting utility for Claude Code | Inspect daily, weekly, monthly, session, and 5-hour-block usage | Setup instructions added in `.claude/skills/ccusage/SKILL.md`; run locally with `npx ccusage@latest`; not a video renderer and does not increase limits |
 | Graphify | Codebase knowledge-graph utility | Map project structure and relationships | Verify exact package/source before installing |
-| Agent Skills | Skill format and loading convention | Package capabilities as small, on-demand instructions | Use progressive loading; do not load every skill globally |
+| Agent Skills | Reusable skill format and workflow packages | Create, select, and maintain task-specific Claude capabilities | Guide added at `.claude/skills/agent-skills/SKILL.md`; skills are instructions, not extra tokens or installed runtimes |
 
 ## Skills added to this repository
 

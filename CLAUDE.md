@@ -13,7 +13,9 @@ For video, animation, audio, or image-processing requests, use the `.claude/skil
 
 For Roblox game ideas and mechanics, use `.claude/skills/roblox-game-design/SKILL.md`. For Luau scripts, Roblox Studio setup, debugging, UI, multiplayer, or saving systems, use `.claude/skills/roblox-game-dev/SKILL.md`.
 
-For large or unfamiliar repositories, dependency tracing, or architecture questions, use `.claude/skills/graphify/SKILL.md` when Graphify is installed and its graph is current. Verify important conclusions against source files.\n\nFor coding tasks, bug fixes, refactoring, or code review, use `.claude/skills/ponytail/SKILL.md` when a minimal-change approach is useful; preserve all requested features, validation, security, and tests.
+For large or unfamiliar repositories, dependency tracing, or architecture questions, use `.claude/skills/graphify/SKILL.md` when Graphify is installed and its graph is current. Verify important conclusions against source files.
+
+For coding tasks, bug fixes, refactoring, or code review, use `.claude/skills/ponytail/SKILL.md` when a minimal-change approach is useful; preserve all requested features, validation, security, and tests.
 
 For OmniRoute gateway, model routing, or provider fallback questions, use `.claude/skills/omniroute/SKILL.md`. Treat it as optional guidance only: never connect providers, install software, alter settings, or handle credentials without explicit approval and appropriate adult review.
 

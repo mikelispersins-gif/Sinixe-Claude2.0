@@ -13,15 +13,20 @@ Skills help Claude follow repeatable workflows and reduce unnecessary context lo
 ## Video creation
 
 - Video task router: [video-studio](.claude/skills/video-studio/SKILL.md)
-- Storyboards, trailers, and editing: [video-production](.claude/skills/video-production/SKILL.md)
+- Storyboards and editing: [video-production](.claude/skills/video-production/SKILL.md)
+- AI video storyboards and prompts: [ai-video-production](.claude/skills/ai-video-production/SKILL.md)
+- Realistic AI footage workflow: [realistic-ai-video](.claude/skills/realistic-ai-video/SKILL.md)
+- Detailed 2D/3D and character animation: [advanced-animation](.claude/skills/advanced-animation/SKILL.md)
+- Voice, music, sound effects, and mixing: [audio-production](.claude/skills/audio-production/SKILL.md)
 - Motion design: [motion-design](.claude/skills/motion-design/SKILL.md)
-- AI video storyboards and shot prompts: [ai-video-production](.claude/skills/ai-video-production/SKILL.md)
 - Higgsfield Katana guide: [higgsfield-katana](.claude/skills/higgsfield-katana/SKILL.md)
 - Video quality checks: [video-qa](.claude/skills/video-qa/SKILL.md)
 - HyperFrames guidance: [hyperframes](.claude/skills/hyperframes/SKILL.md)
 - Remotion starter project: [video-engine](video-engine/README.md)
 - Manual render workflow: [Render Sinixe demo video](.github/workflows/render-video.yml)
 - Background removal with BiRefNet: [background-removal](background-removal/README.md)
+
+The new video skills improve planning, tool selection, animation, audio workflows, and honest quality checks. They do not themselves install a photorealistic video model, professional voice/music generator, Blender, or other runtime. Those require separate tools, accounts, and setup.
 
 ## Roblox game development
 

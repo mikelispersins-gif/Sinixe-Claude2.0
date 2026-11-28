@@ -15,6 +15,9 @@ Skills help Claude follow repeatable workflows and reduce unnecessary context lo
 - Video task router: [video-studio](.claude/skills/video-studio/SKILL.md)
 - Storyboards, trailers, and editing: [video-production](.claude/skills/video-production/SKILL.md)
 - Motion design: [motion-design](.claude/skills/motion-design/SKILL.md)
+- AI video storyboards and shot prompts: [ai-video-production](.claude/skills/ai-video-production/SKILL.md)
+- Higgsfield Katana guide: [higgsfield-katana](.claude/skills/higgsfield-katana/SKILL.md)
+- Video quality checks: [video-qa](.claude/skills/video-qa/SKILL.md)
 - HyperFrames guidance: [hyperframes](.claude/skills/hyperframes/SKILL.md)
 - Remotion starter project: [video-engine](video-engine/README.md)
 - Manual render workflow: [Render Sinixe demo video](.github/workflows/render-video.yml)
@@ -35,4 +38,4 @@ The workflow installs FFmpeg on a temporary GitHub runner, installs the Remotion
 
 ## Important status
 
-The source project and workflow are committed, but the MP4 has not yet been rendered or tested. GitHub Actions must be run to verify the complete pipeline. BiRefNet's Python script is optional and requires a separate Python/model setup; it is not part of the video-render workflow.
+The source project and workflow are committed, but the MP4 has not yet been rendered or tested. Higgsfield Katana is an optional hosted integration; this repository only contains usage guidance and does not connect an account or provide generation credits. GitHub Actions must be run to verify the complete pipeline. BiRefNet's Python script is optional and requires a separate Python/model setup; it is not part of the video-render workflow.

@@ -11,6 +11,7 @@ A beginner-friendly AI assistant project with on-demand skills, a code-based vid
 - Minimal-change coding workflow: [ponytail](.claude/skills/ponytail/SKILL.md)
 - Codebase knowledge graphs: [graphify](.claude/skills/graphify/SKILL.md)
 - Creating and organizing skills: [agent-skills](.claude/skills/agent-skills/SKILL.md)
+- Discovering and evaluating installable skills: [find-skills](.claude/skills/find-skills/SKILL.md)
 
 The usage optimizer encourages focused file reads, fewer repeated tool calls, compact context, smaller targeted tests, and concise replies. Ponytail encourages minimal, complete code changes without cutting validation, security, or necessary tests. Graphify can map large or unfamiliar repositories into a queryable knowledge graph; its guide is included, but the CLI is not installed or tested here. This repository includes the skill guide only; the upstream Claude Code plugin and hooks must be installed separately. The context toolkit documents optional Graphify (for large codebases) and Context Compress (for oversized tool output); neither is installed or verified by adding the guide. In Claude Code, use /clear between unrelated tasks, /compact when context is crowded, and /context to inspect context usage. Skills and these workflow habits can reduce waste, but they do not increase subscription quotas, bypass usage limits, or guarantee a particular percentage saving.
 

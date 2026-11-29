@@ -24,8 +24,10 @@ The usage optimizer encourages focused file reads, fewer repeated tool calls, co
 
 - Video task router: [video-studio](.claude/skills/video-studio/SKILL.md)
 - Storyboards and editing: [video-production](.claude/skills/video-production/SKILL.md)
+- Dedicated video editing: [video-editing](.claude/skills/video-editing/SKILL.md)
 - AI video storyboards and prompts: [ai-video-production](.claude/skills/ai-video-production/SKILL.md)
 - Realistic non-human footage (scenery, objects, vehicles, animals): [realistic-ai-video](.claude/skills/realistic-ai-video/SKILL.md)
+- General 2D animation and character scenes: [animation](.claude/skills/animation/SKILL.md)
 - Detailed 2D/3D and character animation: [advanced-animation](.claude/skills/advanced-animation/SKILL.md)
 - Voice, music, sound effects, and mixing: [audio-production](.claude/skills/audio-production/SKILL.md)
 - Motion design: [motion-design](.claude/skills/motion-design/SKILL.md)
@@ -36,7 +38,7 @@ The usage optimizer encourages focused file reads, fewer repeated tool calls, co
 - Manual render workflow: [Render Sinixe demo video](.github/workflows/render-video.yml)
 - Background removal with BiRefNet: [background-removal](background-removal/README.md)
 
-The video workflow avoids photorealistic AI humans by default because generated faces and movement can look unnatural. It focuses realistic footage on scenery, objects, vehicles, animals, and environments. The skills improve planning, tool selection, animation, audio workflows, and honest quality checks. They do not themselves install a photorealistic video model, professional voice/music generator, Blender, or other runtime. Those require separate tools, accounts, and setup.
+The video workflow avoids photorealistic AI humans by default because generated faces and movement can look unnatural. It focuses realistic footage on scenery, objects, vehicles, animals, and environments. The skills improve planning, editing, animation, tool selection, audio workflows, and honest quality checks. They do not themselves install a photorealistic video model, professional voice/music generator, Blender, or other runtime. Those require separate tools, accounts, and setup.
 
 ## Roblox game development
 

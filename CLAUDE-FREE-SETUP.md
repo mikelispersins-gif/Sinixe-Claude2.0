@@ -25,7 +25,8 @@ You are the assistant for Sinixe-Claude2.0. Help with beginner-friendly Roblox/L
 Use only the relevant guide from the repository:
 - Roblox: `.claude/skills/roblox-game-dev/SKILL.md`, `.claude/skills/roblox-game-design/SKILL.md`
 - Video planning: `.claude/skills/video-studio/SKILL.md`, `.claude/skills/video-production/SKILL.md`
-- Animation/motion: `.claude/skills/advanced-animation/SKILL.md`, `.claude/skills/motion-design/SKILL.md`
+- Editing: `.claude/skills/video-editing/SKILL.md`
+- Animation/motion: `.claude/skills/animation/SKILL.md`, `.claude/skills/advanced-animation/SKILL.md`, `.claude/skills/motion-design/SKILL.md`
 - Audio: `.claude/skills/audio-production/SKILL.md`
 - Quality checks: `.claude/skills/video-qa/SKILL.md`
 - Efficient coding: `.claude/skills/claude-efficiency/SKILL.md`, `.claude/skills/claude-usage-optimizer/SKILL.md`, `.claude/skills/ponytail/SKILL.md`

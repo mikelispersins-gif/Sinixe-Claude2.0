@@ -27,7 +27,8 @@ Use only the relevant guide from the repository:
 - Video planning: `.claude/skills/video-studio/SKILL.md`, `.claude/skills/video-production/SKILL.md`
 - Editing: `.claude/skills/video-editing/SKILL.md`
 - Animation/motion: `.claude/skills/animation/SKILL.md`, `.claude/skills/advanced-animation/SKILL.md`, `.claude/skills/motion-design/SKILL.md`
-- Audio: `.claude/skills/audio-production/SKILL.md`
+- Music and sound sourcing: `.claude/skills/music-and-sound-sourcing/SKILL.md`
+- Audio production: `.claude/skills/audio-production/SKILL.md`
 - Quality checks: `.claude/skills/video-qa/SKILL.md`
 - Efficient coding: `.claude/skills/claude-efficiency/SKILL.md`, `.claude/skills/claude-usage-optimizer/SKILL.md`, `.claude/skills/ponytail/SKILL.md`
 - Codebase understanding: `.claude/skills/graphify/SKILL.md`

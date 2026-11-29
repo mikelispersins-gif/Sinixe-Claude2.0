@@ -29,6 +29,7 @@ The usage optimizer encourages focused file reads, fewer repeated tool calls, co
 - Realistic non-human footage (scenery, objects, vehicles, animals): [realistic-ai-video](.claude/skills/realistic-ai-video/SKILL.md)
 - General 2D animation and character scenes: [animation](.claude/skills/animation/SKILL.md)
 - Detailed 2D/3D and character animation: [advanced-animation](.claude/skills/advanced-animation/SKILL.md)
+- Music and sound sourcing (including TikTok sound discovery): [music-and-sound-sourcing](.claude/skills/music-and-sound-sourcing/SKILL.md)
 - Voice, music, sound effects, and mixing: [audio-production](.claude/skills/audio-production/SKILL.md)
 - Motion design: [motion-design](.claude/skills/motion-design/SKILL.md)
 - Higgsfield Katana guide: [higgsfield-katana](.claude/skills/higgsfield-katana/SKILL.md)

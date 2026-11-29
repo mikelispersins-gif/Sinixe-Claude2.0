@@ -5,6 +5,7 @@ Every `SKILL.md` under `.claude/skills/` is copied from its original public upst
 | Local skill | Original upstream file | License |
 |---|---|---|
 | find-skills | https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md | MIT |
+| skill-creator (root folder, linked from `.claude/skills/skill-creator`) | https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md | No root LICENSE file found in the checked upstream repository |
 | hyperframes | https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md | Apache-2.0 |
 | motion-doctrine | https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/motion-doctrine/SKILL.md | Apache-2.0 |
 | captions-overlay | https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/captions-overlay/SKILL.md | Apache-2.0 |
